@@ -1,4 +1,4 @@
-Common problems and their solutions. If your problem is not here, see the [InstaloaderSharp troubleshooting page](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Troubleshooting-and-FAQ), which covers the downloading itself in more detail.
+Common problems and their solutions. If your problem is not here, see the [InstaloaderSharp troubleshooting page](https://github.com/pzyber/InstaloaderSharp/wiki/Troubleshooting-and-FAQ), which covers the downloading itself in more detail.
 
 ## Contents
 
@@ -26,8 +26,8 @@ The GUI does not download anything itself: it passes your options to Instaloader
 
 | `InstaloaderSharp.exe` shows… | The problem is probably in… | Report it to |
 |---|---|---|
-| the same error or the same wrong result | InstaloaderSharp, or a change on Instagram's side | [InstaloaderSharp issues](https://github.com/InstaloaderSharp/InstaloaderSharp/issues) |
-| no problem | the GUI | [InstaloaderSharp GUI issues](https://github.com/InstaloaderSharp/InstaloaderSharpGUI/issues) |
+| the same error or the same wrong result | InstaloaderSharp, or a change on Instagram's side | [InstaloaderSharp issues](https://github.com/pzyber/InstaloaderSharp/issues) |
+| no problem | the GUI | [InstaloaderSharp GUI issues](https://github.com/pzyber/InstaloaderSharpGUI/issues) |
 
 As a rule of thumb, errors in the output while downloading, missing or wrong files, and sign-in failures usually come from InstaloaderSharp or Instagram. Problems with the window, options without effect, wrong messages before starting, importing command lines, the Activity page and the Look up page usually come from the GUI.
 
@@ -55,6 +55,9 @@ Enter your Instagram username on the Account page, not your e-mail address or ph
 
 ***Checkpoint required. Point your browser to …***
 Instagram wants to confirm that it is you. Open the link in a browser where you are signed in to the same account, follow the instructions, and try again. Or use **Browser cookies**.
+
+***Instagram asks to verify the account: it redirected … to its verification page***
+The session is valid, but Instagram wants the account verified before it answers further requests. Open instagram.com in a web browser signed in with the account and complete the verification there; the program cannot do it for you. Then let the account rest for a while before downloading again. The message appears when signing in, importing cookies or checking the session, and a download then ends with **Login failed**; when Instagram asks during a download, it ends with **Download aborted**, and the position is saved. Older versions of InstaloaderSharp report the session as not signed in instead: **Check session** says that there is no valid session, and a download asks for the password. Use InstaloaderSharp 1.1.5 or later.
 
 **Importing browser cookies finds no cookies, or is not signed in.**
 Sign in to instagram.com in that browser first. Close Chromium-based browsers (Chrome, Edge, Brave, Opera, Vivaldi) before importing. Recent Chrome versions encrypt cookies so that only Chrome can read them; use Firefox or LibreWolf.
@@ -85,7 +88,7 @@ Instagram has flagged the account and asks for a verification. Open instagram.co
 ***Download aborted: Instagram keeps redirecting …*, or endless *HTTP redirect from … to https://www.instagram.com/* lines in the output.**
 Instagram redirects every request of the account, usually because the account is suspended, restricted or signed out. Open Instagram in a web browser with that account and follow the instructions there; a suspended account may have to be appealed. Then sign in again on the Account page, or import fresh browser cookies. With InstaloaderSharp 1.1.0 or later, the download stops by itself with **Download aborted**; older versions follow the redirects forever, so click **Stop**.
 
-See [Rate limits and blocks](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Troubleshooting-and-FAQ#rate-limits-and-blocks) and [Rate limits and connections](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Rate-limits-and-connections) in the InstaloaderSharp manual.
+See [Rate limits and blocks](https://github.com/pzyber/InstaloaderSharp/wiki/Troubleshooting-and-FAQ#rate-limits-and-blocks) and [Rate limits and connections](https://github.com/pzyber/InstaloaderSharp/wiki/Rate-limits-and-connections) in the InstaloaderSharp manual.
 
 ## Profiles and posts
 
@@ -164,7 +167,7 @@ Setting the downloaded file's date failed on the network drive. Use InstaloaderS
 Existing files are only recognized under the names the current pattern gives. Change patterns before the first download, or use **Remember latest downloads**.
 
 **Can I use the same folders with InstaloaderSharp or Instaloader on the command line?**
-Yes. All three write the same files and names; see [Interoperability with Instaloader](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Interoperability-with-Instaloader).
+Yes. All three write the same files and names; see [Interoperability with Instaloader](https://github.com/pzyber/InstaloaderSharp/wiki/Interoperability-with-Instaloader).
 
 ## Updates and resuming
 
