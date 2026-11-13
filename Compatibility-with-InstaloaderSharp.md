@@ -11,7 +11,7 @@ InstaloaderSharp GUI needs `InstaloaderSharp.exe`, which does the actual downloa
 
 ## Which InstaloaderSharp version to use
 
-Every InstaloaderSharp GUI release is tested with one InstaloaderSharp version, which is named at the top of the [README](https://github.com/InstaloaderSharp/InstaloaderSharpGUI#readme) and in the release notes. **Use that version.** Download it from the [InstaloaderSharp releases](https://github.com/InstaloaderSharp/InstaloaderSharp/releases), and put `InstaloaderSharp.exe` in the same folder as `InstaloaderSharpGUI.exe`.
+Every InstaloaderSharp GUI release is tested with one InstaloaderSharp version, which is named at the top of the [README](https://github.com/pzyber/InstaloaderSharpGUI#readme) and in the release notes. **Use that version.** Download it from the [InstaloaderSharp releases](https://github.com/pzyber/InstaloaderSharp/releases), and put `InstaloaderSharp.exe` in the same folder as `InstaloaderSharpGUI.exe`.
 
 Later InstaloaderSharp versions usually work too, but have not been tested with your GUI version. Only use a later version if you run into problems that a newer InstaloaderSharp fixes, for example after a change on Instagram's side. Older versions are not recommended: features of the GUI may not work with them (see [below](#features-that-need-a-newer-instaloadersharp)).
 
@@ -29,7 +29,7 @@ Please include both versions in bug reports.
 ## Updating InstaloaderSharp
 
 1. Close InstaloaderSharp GUI.
-2. Download the new `InstaloaderSharp-<version>-win.zip` from the [InstaloaderSharp releases](https://github.com/InstaloaderSharp/InstaloaderSharp/releases).
+2. Download the new `InstaloaderSharp-<version>-win.zip` from the [InstaloaderSharp releases](https://github.com/pzyber/InstaloaderSharp/releases).
 3. Replace `InstaloaderSharp.exe` next to `InstaloaderSharpGUI.exe` with the new one.
 4. Start the GUI and check the version under *Settings → About*.
 
@@ -41,6 +41,7 @@ Some features depend on fixes in InstaloaderSharp:
 
 | Feature | Needs InstaloaderSharp |
 |---|---|
+| A clear message when Instagram wants the account **verified** and redirects to its verification page: signing in, **Check session** and downloads report *Instagram asks to verify the account* (older versions report the valid session as not signed in, and ask for the password) | 1.1.5 or later |
 | Downloading into a folder on a **network drive or share** without stopping after the first picture (older versions can fail to set the file's date there) | 1.1.4 or later |
 | Stopping with **Download aborted** when Instagram asks a signed-in account for a verification (captcha), instead of retrying and going on with the next targets; one request per signed-in reel instead of two; lower request limits when signed in. All three make it less likely that Instagram flags the account | 1.1.3 or later |
 | **Highlights** that Instagram refuses to list (400 "invalid request"), and downloading the remaining highlights when one fails (older versions stop at the first failing highlight) | 1.1.1 or later |
@@ -51,7 +52,7 @@ Some features depend on fixes in InstaloaderSharp:
 | Downloading posts of profiles when signed in, for accounts affected by an Instagram change in October 2026 (older versions download no posts and report a redirect to Instagram's home page) | 1.0.2 or later |
 | Paths longer than 260 characters, if enabled in Windows; names with formatted dates such as `{date_utc:%c}` | 1.0.1 or later |
 
-See the [InstaloaderSharp releases](https://github.com/InstaloaderSharp/InstaloaderSharp/releases) for everything that changed in each version.
+See the [InstaloaderSharp releases](https://github.com/pzyber/InstaloaderSharp/releases) for everything that changed in each version.
 
 ## When the versions do not fit together
 
