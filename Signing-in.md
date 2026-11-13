@@ -92,7 +92,7 @@ The program reads the browser's Instagram cookies, checks which account they bel
 - Recent Chrome versions encrypt cookies in a way that other programs cannot decrypt. Use Firefox or LibreWolf if Chrome does not work.
 - The imported session belongs to the browser: signing out in the browser ends it.
 
-See [Importing the login from your web browser](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Logging-in#importing-the-login-from-your-web-browser) in the InstaloaderSharp manual for the details of each browser.
+See [Importing the login from your web browser](https://github.com/pzyber/InstaloaderSharp/wiki/Logging-in#importing-the-login-from-your-web-browser) in the InstaloaderSharp manual for the details of each browser.
 
 ## Checking the session and signing out
 
@@ -124,7 +124,7 @@ Every account has its own session file. To switch accounts, click **Use** on its
 - A session file still gives access to your account. Keep `%LOCALAPPDATA%\Instaloader` private, and never post session files, cookies or two-factor codes, for example in bug reports.
 - Use a secondary account for large downloads, and avoid using the account heavily in the app or browser while downloading.
 
-See [Keeping your account safe](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Logging-in#keeping-your-account-safe) in the InstaloaderSharp manual.
+See [Keeping your account safe](https://github.com/pzyber/InstaloaderSharp/wiki/Logging-in#keeping-your-account-safe) in the InstaloaderSharp manual.
 
 ## Sign-in problems
 
@@ -132,9 +132,10 @@ See [Keeping your account safe](https://github.com/InstaloaderSharp/InstaloaderS
 |---|---|
 | The password is not accepted, although it is correct | Make sure you entered your username, not your e-mail address. If Instagram refuses anyway, use your browser's login. |
 | *Checkpoint required. Point your browser to …* | Instagram wants to confirm that it is you. Open the link in a browser where you are signed in to the same account, confirm, and try again, or use your browser's login. |
+| *Instagram asks to verify the account: it redirected … to its verification page* | The session is valid, but Instagram wants the account verified first. Open instagram.com in a browser signed in with the account, complete the verification there, and try again later. Needs InstaloaderSharp 1.1.5 or later; older versions report the session as not signed in. |
 | Importing browser cookies fails, or finds no cookies | Close the browser and try again, use Firefox, and check that you are signed in to instagram.com in that browser. For a non-default browser profile, choose its **Cookie file**. |
 | It imports the wrong account | The browser's default profile is signed in to another account. Sign in with the right account there, or choose the right **Cookie file**. |
 | The session stopped working | Sign in again, or import fresh cookies. |
 | Two-factor authentication does not work | Use your browser's login. |
 
-See also [Troubleshooting and FAQ](Troubleshooting-and-FAQ#signing-in) and [Login problems](https://github.com/InstaloaderSharp/InstaloaderSharp/wiki/Logging-in#login-problems) in the InstaloaderSharp manual.
+See also [Troubleshooting and FAQ](Troubleshooting-and-FAQ#signing-in) and [Login problems](https://github.com/pzyber/InstaloaderSharp/wiki/Logging-in#login-problems) in the InstaloaderSharp manual.
